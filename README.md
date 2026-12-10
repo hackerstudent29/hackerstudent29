@@ -1,85 +1,93 @@
 <div align="center">
-  <img src="assets/profile-v2-header.svg" width="100%" alt="Ramanathan S. — Software Developer, B.Tech IT" />
 
-  <br />
+  <img width="100%" alt="Ramanathan S. — Software Developer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101D35,50:164E63,100:4F46E5&amp;height=240&amp;section=header&amp;text=Ramanathan%20S.&amp;fontSize=60&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Software%20Developer%20%20%2F%20%20B.Tech%20Information%20Technology&amp;descSize=17&amp;descAlignY=57&amp;animation=fadeIn" />
+
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=3200&amp;pause=1500&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=45&amp;lines=Building+Zenify;Backend+%26+Full-Stack+Development;Real-Time+Systems+%26+Applied+AI" alt="Building Zenify, backend and full-stack development, real-time systems and applied AI" /></a>
 
   <a href="https://linkedin.com/in/ramanathan-s-it"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ramanathanb86@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/hackerstudent29?tab=repositories"><img src="https://img.shields.io/badge/Repositories-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/hackerstudent29?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+  <a href="https://listenzenify.vercel.app"><img src="https://img.shields.io/badge/Zenify-4F46E5?style=for-the-badge&amp;logo=musicbrainz&amp;logoColor=white" alt="Zenify website" /></a>
+
 </div>
 
-## About me
+## About
 
-I'm Ramanathan, a B.Tech Information Technology student at Mohamed Sathak A.J. College of Engineering, Chennai. I build software with a focus on reliable backend systems, intuitive interfaces and practical AI.
+I'm a B.Tech Information Technology student at **Mohamed Sathak A.J. College of Engineering, Chennai**. I build software around reliable backend systems, intuitive interfaces and practical AI.
 
-Currently building **[Zenify](https://github.com/hackerstudent29/Zenify)** and exploring real-time applications, database design and hybrid retrieval.
+- Currently building **Zenify**, an Apple Music-inspired music app.
+- Interested in backend engineering, real-time applications, full-stack development and retrieval-augmented generation (RAG).
+- Open to software engineering internships and project collaborations.
 
-## Selected projects
+## Featured work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/hackerstudent29/Zenify"><img src="assets/profile-v2-zenify.svg" width="100%" alt="Zenify — Music player with synced lyrics and group listening" /></a>
-      <p>A music player with a refined listening experience, synchronized lyrics and real-time group listening.</p>
-      <a href="https://github.com/hackerstudent29/Zenify"><b>View repository ↗</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/profile-v2-lorin.svg" width="100%" alt="Lorin AI — Institutional AI assistant" />
-      <p>Institutional question answering with BM25 keyword search, Qdrant vector retrieval and reciprocal rank fusion.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/profile-v2-eventpulse.svg" width="100%" alt="EventPulse — Concurrent event booking" />
-      <p>Event booking with database locking, concurrent seat reservations and live seating updates.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/profile-v2-venue.svg" width="100%" alt="Venue Turf — Sports venue discovery" />
-      <p>Map-based venue discovery, slot scheduling and database-level availability checks.</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/hackerstudent29/Zenify"><img width="49%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=hackerstudent29&amp;repo=Zenify&amp;theme=tokyonight&amp;show_owner=false" alt="Zenify repository card" /></a>
+  <a href="https://github.com/hackerstudent29/Lorin-AI"><img width="49%" align="top" src="https://github-readme-stats.vercel.app/api/pin/?username=hackerstudent29&amp;repo=Lorin-AI&amp;theme=tokyonight&amp;show_owner=false" alt="Lorin AI repository card" /></a>
+</div>
+
+| Project | What I'm building |
+| :--- | :--- |
+| **[Zenify](https://github.com/hackerstudent29/Zenify)** | Music streaming, synchronized lyrics, group listening and a refined Flutter interface. [Website](https://listenzenify.vercel.app) |
+| **[Lorin AI](https://github.com/hackerstudent29/Lorin-AI)** | Institutional assistant using FastAPI, Qdrant and hybrid retrieval for college-related questions. |
+| **[Event Management System](https://github.com/hackerstudent29/Event-Management-System-main)** | Event management and registration. |
+| **[Formora](https://github.com/hackerstudent29/Formora)** | Explore the project repository. |
 
 ## Technology stack
 
+<div align="center">
+
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1E293B?style=flat-square&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-1E293B?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=white)
+<a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=java,python,ts,js,kotlin,dart&amp;theme=dark&amp;perline=6" alt="Java, Python, TypeScript, JavaScript, Kotlin, Dart" /></a>
 
-**Backend & AI**
+**Backend & frontend**
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1E293B?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-1E293B?style=flat-square&logo=fastify&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=white) ![WebSockets](https://img.shields.io/badge/WebSockets-1E293B?style=flat-square&logo=socketdotio&logoColor=white) ![Hybrid RAG](https://img.shields.io/badge/Hybrid%20RAG-1E293B?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-1E293B?style=flat-square)
+<a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,react,nextjs,flutter,tailwind,threejs&amp;theme=dark&amp;perline=8" alt="Spring Boot, FastAPI, Node.js, React, Next.js, Flutter, Tailwind CSS, Three.js" /></a>
 
-**Frontend & mobile**
+**Data, infrastructure & tools**
 
-![React](https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-1E293B?style=flat-square&logo=threedotjs&logoColor=white) ![ExoPlayer](https://img.shields.io/badge/ExoPlayer-1E293B?style=flat-square&logo=android&logoColor=white)
+<a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=postgres,redis,supabase,prisma,docker,aws,vercel,git&amp;theme=dark&amp;perline=8" alt="PostgreSQL, Redis, Supabase, Prisma, Docker, AWS, Vercel, Git" /></a>
 
-**Data & infrastructure**
+<sub>Also working with Fastify, WebSockets, ExoPlayer, Qdrant, SQL and hybrid RAG.</sub>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1E293B?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-1E293B?style=flat-square&logo=prisma&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white) ![AWS RDS](https://img.shields.io/badge/AWS%20RDS-1E293B?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-1E293B?style=flat-square&logo=vercel&logoColor=white)
+</div>
 
 ## Experience & education
 
 | Role | Organisation | Period |
 | :--- | :--- | :--- |
-| Backend Intern | **CodeAlpha** · REST APIs, authentication, data modelling | Feb – Mar 2026 |
-| Java Full Stack | **Apollo Computer** · Spring Boot, JPA, PostgreSQL | Jan – Feb 2026 |
-| B.Tech Information Technology | **MSAJCE** · Anna University, Chennai | Undergraduate |
+| Backend Intern | **CodeAlpha** — REST APIs, authentication, data modelling | Feb – Mar 2026 |
+| Java Full Stack | **Apollo Computer** — Spring Boot, JPA, PostgreSQL | Jan – Feb 2026 |
+| B.Tech Information Technology | **MSAJCE**, Anna University — Chennai | Undergraduate |
 
 ## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hackerstudent29&amp;show_icons=true&amp;hide_border=false&amp;bg_color=121d2b&amp;border_color=35465a&amp;title_color=83b4ff&amp;text_color=c0ccda&amp;icon_color=69dfbf" width="54%" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackerstudent29&amp;layout=compact&amp;bg_color=121d2b&amp;border_color=35465a&amp;title_color=83b4ff&amp;text_color=c0ccda" width="41%" alt="Most used languages" />
+
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hackerstudent29&amp;theme=tokyonight&amp;animation=draw" alt="GitHub contribution overview" /></a>
+
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" align="top" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hackerstudent29&amp;theme=tokyonight&amp;animation=fade" alt="GitHub statistics" /></a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" align="top" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hackerstudent29&amp;theme=tokyonight&amp;animation=fade" alt="Repository language distribution" /></a>
+
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="80%" src="https://streak-stats.demolab.com?user=hackerstudent29&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" /></a>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hackerstudent29/hackerstudent29/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hackerstudent29/hackerstudent29/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/hackerstudent29/hackerstudent29/output/github-contribution-grid-snake.svg" alt="Animated contribution snake" />
+  </picture>
+
 </div>
 
 <div align="center">
-  <a href="https://github.com/hackerstudent29?tab=repositories">Explore my repositories</a>
-</div>
 
----
+  **Let's build something useful.**
 
-<div align="center">
-  <b>Open to software engineering internships and meaningful collaborations.</b><br />
-  <a href="mailto:ramanathanb86@gmail.com">Get in touch</a> · <a href="https://linkedin.com/in/ramanathan-s-it">Connect on LinkedIn</a>
+  [Get in touch](mailto:ramanathanb86@gmail.com) · [Connect on LinkedIn](https://linkedin.com/in/ramanathan-s-it)
+
+  <sub>Components: <a href="https://github.com/kyechan99/capsule-render">Capsule Render</a> · <a href="https://github.com/DenverCoder1/readme-typing-svg">Typing SVG</a> · <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a> · <a href="https://github.com/badges/shields">Shields</a> · <a href="https://github.com/anuraghazra/github-readme-stats">Readme Stats</a> · <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">Summary Cards</a> · <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a> · <a href="https://github.com/Platane/snk">Snake</a></sub>
+
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101D35,50:164E63,100:4F46E5&amp;height=100&amp;section=footer" />
+
 </div>
