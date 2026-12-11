@@ -6,6 +6,7 @@
 
   <a href="https://linkedin.com/in/ramanathan-s-it"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ramanathanb86@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sponsors/hackerstudent29"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Sponsor hackerstudent29" /></a>
   <a href="https://github.com/hackerstudent29?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
   <a href="https://listenzenify.vercel.app"><img src="https://img.shields.io/badge/Zenify-4F46E5?style=for-the-badge&amp;logo=musicbrainz&amp;logoColor=white" alt="Zenify website" /></a>
 
